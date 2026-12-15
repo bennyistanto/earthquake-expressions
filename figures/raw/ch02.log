@@ -1,0 +1,13 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    setup
+ok    first_view
+ok    select_dialog
+ok    select_run
+ok    calculator
+ok    calculator_default_length
+ok    length_result
+ok    classes
+ok    classes_picture
+ok    menus
+ok    write_notes

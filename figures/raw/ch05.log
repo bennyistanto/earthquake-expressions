@@ -1,0 +1,11 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    setup
+ok    actions
+ok    filter_dialog
+ok    apply_filter
+ok    panel_picture
+ok    select_modes
+ok    store
+ok    stored_where
+ok    write_notes

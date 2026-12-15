@@ -1,0 +1,11 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    setup
+ok    table_04_table_before
+ok    close_tables
+ok    calc_04_convert
+ok    add_fields
+ok    table_04_table_after
+ok    gui_zones
+ok    close_tables
+ok    write_notes

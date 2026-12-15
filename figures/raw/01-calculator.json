@@ -1,0 +1,144 @@
+{
+ "editor": [
+  20,
+  244,
+  343,
+  191
+ ],
+ "tree": [
+  385,
+  244,
+  290,
+  276
+ ],
+ "help_browser": [
+  688,
+  214,
+  292,
+  118
+ ],
+ "label:mFieldNameLabel": [
+  17,
+  93,
+  101,
+  24,
+  "Output field name"
+ ],
+ "label:mOutputFieldWidthLabel": [
+  17,
+  147,
+  101,
+  21,
+  "Output field length"
+ ],
+ "label:mOutputFieldTypeLabel": [
+  17,
+  120,
+  101,
+  24,
+  "Output field type"
+ ],
+ "label:mOutputFieldPrecisionLabel": [
+  214,
+  147,
+  48,
+  21,
+  "Precision"
+ ],
+ "label:label_4": [
+  688,
+  342,
+  33,
+  24,
+  "Values"
+ ],
+ "label:label": [
+  20,
+  504,
+  44,
+  16,
+  "Preview:"
+ ],
+ "label:mPreviewLabel": [
+  70,
+  504,
+  293,
+  16,
+  "7"
+ ],
+ "label:label_2": [
+  20,
+  478,
+  39,
+  16,
+  "Feature"
+ ],
+ "label:mInfoIcon": [
+  20,
+  544,
+  64,
+  64,
+  ""
+ ],
+ "label:mOnlyVirtualFieldsInfoLabel": [
+  90,
+  614,
+  890,
+  16,
+  "This layer does not support adding new provider fields. You can only add virtual"
+ ],
+ "widget:mOnlyUpdateSelectedCheckBox": [
+  11,
+  11,
+  347,
+  21
+ ],
+ "widget:mNewFieldGroupBox": [
+  11,
+  38,
+  347,
+  133
+ ],
+ "widget:mOutputFieldTypeComboBox": [
+  124,
+  120,
+  228,
+  24
+ ],
+ "widget:mOutputFieldNameLineEdit": [
+  124,
+  93,
+  228,
+  24
+ ],
+ "widget:mUpdateExistingGroupBox": [
+  364,
+  38,
+  625,
+  133
+ ],
+ "widget:mValuesListView": [
+  688,
+  402,
+  292,
+  118
+ ],
+ "widget:txtSearchEdit": [
+  385,
+  214,
+  204,
+  24
+ ],
+ "widget:mExpressionPreviewWidget": [
+  20,
+  474,
+  343,
+  46
+ ],
+ "widget:mFeaturePickerWidget": [
+  65,
+  474,
+  298,
+  24
+ ]
+}

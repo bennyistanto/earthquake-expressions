@@ -1,0 +1,17 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    watchdog
+ok    folder
+ok    delimited_dialog
+ok    delimited_picture
+ok    load_provinces
+ok    load
+ok    map_picture
+ok    table_01_table
+ok    close_tables
+ok    calc_01_calculator
+ok    calc_01_null_preview
+ok    calc_01_values
+ok    calc_01_coalesce
+ok    table_01_no_depth
+ok    write_notes

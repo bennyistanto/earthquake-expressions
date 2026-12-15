@@ -1,0 +1,12 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    setup
+ok    display_name
+ok    set_display
+ok    calc_03_format
+ok    calc_03_regexp
+ok    add_fields
+ok    calc_03_country_values
+ok    table_03_table
+ok    close_tables
+ok    write_notes
