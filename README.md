@@ -1,5 +1,10 @@
 # Expressions in QGIS: Earthquakes in Indonesia
 
+<!-- working-repo -->
+> This is the working repository. The published version is rendered at <https://osgeo.id/earthquake-expressions/en/>
+> from the source at <https://github.com/osgeoid/earthquake-expressions>, where issues and pull requests go.
+<!-- /working-repo -->
+
 A tutorial by [OSGeo Indonesia](https://osgeo.id/): the expression language of QGIS, end to end, taught on one
 dataset, the U.S. Geological Survey catalogue of the earthquakes around Indonesia since 1900. The reader ends with an
 earthquake explorer, a QGIS project where every style, label, filter, form and page is an expression, and a

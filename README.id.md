@@ -1,5 +1,10 @@
 # Ekspresi di QGIS: Gempa Bumi di Indonesia
 
+<!-- working-repo -->
+> Ini adalah repositori kerja. Versi terbitnya dirender di <https://osgeo.id/earthquake-expressions/id/> dari sumber
+> di <https://github.com/osgeoid/earthquake-expressions>, tempat issue dan pull request diajukan.
+<!-- /working-repo -->
+
 Tutorial dari [OSGeo Indonesia](https://osgeo.id/): bahasa ekspresi QGIS dari awal sampai akhir, dipelajari dengan
 satu dataset, yaitu katalog gempa U.S. Geological Survey di sekitar Indonesia sejak 1900. Di akhir tutorial pembaca
 memiliki penjelajah gempa, proyek QGIS yang setiap gaya, label, filter, formulir, dan halamannya adalah ekspresi,
